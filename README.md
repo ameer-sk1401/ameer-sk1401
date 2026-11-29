@@ -17,9 +17,8 @@ markdown
 - 💼 4 years building Python and Java backend services, full-stack applications, and GenAI systems on AWS
 - 🔭 Currently building: **agentic AI systems, RAG platforms, and distributed backend systems**
 - 🌱 Focus areas: **LLM agents & MCP, event-driven architecture, and cloud-native backends**
-- 💬 Open to **Software Engineer, Python Full Stack, and GenAI roles** — open to relocate
-- 📫 Reach me: **ameersk1401@gmail.com** | **ameershaik1401@gmail.com**
-- 🌐 Portfolio: **https://ameer-sk-portfolio.netlify.app/**
+- 💬 Open to **Full Stack Software Engineer, Python & Java Backend roles and GenAI roles** — open to relocate
+- 📫 Reach me: **ameer.ai3042@gmail.com** 
 - 🏅 Certifications: **AWS Solutions Architect – Associate (SAA-C03)** · **Azure Administrator Associate (AZ-104)** · **HashiCorp Terraform Associate**
 
 ---
