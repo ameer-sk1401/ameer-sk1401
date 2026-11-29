@@ -6,8 +6,7 @@ markdown
 <h3 align="center">Full Stack & GenAI Engineer | Python · Java · AWS | Open to Relocate</h3>
 
 <p align="center">
-  <a href="mailto:ameersk1401@gmail.com"><img src="https://img.shields.io/badge/Email-ameersk1401%40gmail.com-red?logo=gmail" alt="Email ameersk1401@gmail.com" /></a>
-  <a href="mailto:ameershaik1401@gmail.com"><img src="https://img.shields.io/badge/Email-ameershaik1401%40gmail.com-red?logo=gmail" alt="Email ameershaik1401@gmail.com" /></a>
+  <a href="mailto:ameer.ai3042@gmail.com"><img src="https://img.shields.io/badge/Email-ameersk1401%40gmail.com-red?logo=gmail" alt="Email ameer.ai3042@gmail.com" /></a>
   <a href="https://ameer-sk-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ameer--sk--portfolio-blue?logo=netlify" alt="Portfolio" /></a>
 </p>
 
@@ -134,7 +133,7 @@ A ride-hailing dispatch system with Redis GEO + H3 driver matching, Redisson dis
 
 ### 🌐 Connect with me
 <p align="left">
-  <a href="mailto:ameersk1401@gmail.com" target="_blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="Email ameersk1401@gmail.com" height="30" width="40" /></a>
-  <a href="mailto:ameershaik1401@gmail.com" target="_blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="Email ameershaik1401@gmail.com" height="30" width="40" /></a>
-  <a href="https://ameer-sk-portfolio.netlify.app/" target="_blank"><img align="center" src="https://img.shields.io/badge/Portfolio-Visit-blue?logo=netlify" alt="Portfolio" /></a>
+  <a href="mailto:ameer.ai3042@gmail.com" target="_blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="Email ameer.ai3042@gmail.com" height="30" width="40" /></a>
+  <a href="mailto:ameer.ai3042@gmail.com" target="_blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="Email ameer.ai3042@gmail.com" height="30" width="40" /></a>
+ 
 </p>
