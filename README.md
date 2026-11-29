@@ -1,6 +1,3 @@
-Here you go, copy-paste this into your profile README.md:
-
-markdown
 <!-- Header -->
 <h1 align="center">Hi 👋, I'm Ameer Shaik</h1>
 <h3 align="center">Full Stack & GenAI Engineer | Python · Java · AWS | Open to Relocate</h3>
