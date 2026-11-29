@@ -6,8 +6,8 @@ markdown
 <h3 align="center">Full Stack & GenAI Engineer | Python · Java · AWS | Open to Relocate</h3>
 
 <p align="center">
-  <a href="mailto:ameer.ai3042@gmail.com"><img src="https://img.shields.io/badge/Email-ameersk1401%40gmail.com-red?logo=gmail" alt="Email ameer.ai3042@gmail.com" /></a>
-  <a href="https://ameer-sk-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ameer--sk--portfolio-blue?logo=netlify" alt="Portfolio" /></a>
+  <a href="mailto:ameer.ai3042@gmail.com"><img src="https://img.shields.io/badge/Email-ameer.ai3042%40gmail.com-red?logo=gmail" alt="Email ameer.ai3042@gmail.com" /></a>
+
 </p>
 
 ---
